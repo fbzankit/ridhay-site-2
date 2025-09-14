@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "68c688b21d1c0ce288f752ab",
+    "id": "c9a83117-36b9-4bf0-8803-7a49a1d0962e",
+    "name": "Test User",
+    "email": "test@example.com",
+    "message": "This is a test contact message for Ridhay's website.",
+    "is_read": true,
+    "created_at": "2025-09-14 09:19:46.607000"
+  },
+  {
+    "_id": "68c6890e1d1c0ce288f752ac",
+    "id": "8e484aa2-db22-44bd-9e65-cb80b8ca32d3",
+    "name": "Test User",
+    "email": "test@example.com",
+    "message": "This is a test message from automated testing.",
+    "is_read": false,
+    "created_at": "2025-09-14 09:21:18.836000"
+  }
+]

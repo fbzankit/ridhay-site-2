@@ -1,0 +1,23 @@
+[
+  {
+    "_id": "68c6881ab91a238d2ea83c61",
+    "id": "social-instagram-001",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/ridhaysukhija",
+    "is_active": true
+  },
+  {
+    "_id": "68c6881ab91a238d2ea83c62",
+    "id": "social-youtube-001",
+    "platform": "youtube",
+    "url": "https://youtube.com/@ridhaysukhija",
+    "is_active": true
+  },
+  {
+    "_id": "68c688b21d1c0ce288f752a8",
+    "id": "eceda086-9f77-4a5f-ad7e-26bfa7e4e958",
+    "platform": "instagram",
+    "url": "https://instagram.com/ridhaysukhija",
+    "is_active": true
+  }
+]

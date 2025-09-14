@@ -1,0 +1,15 @@
+{
+  "export_date": "2025-09-14T09:35:59.435128",
+  "database_name": "test_database",
+  "collections_exported": 7,
+  "total_collections": 7,
+  "collections": [
+    "users",
+    "blogs",
+    "affiliates",
+    "contacts",
+    "social_links",
+    "site_settings",
+    "advertisements"
+  ]
+}

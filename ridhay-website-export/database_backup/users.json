@@ -1,0 +1,11 @@
+[
+  {
+    "_id": "68c6881ab91a238d2ea83c60",
+    "id": "admin-user-001",
+    "username": "admin",
+    "email": "ankit@example.com",
+    "password": "$2b$12$zEXCdnr2tbmdgb0P.Giw5ef30dECvTIrwjqEiUkJLCquE8dR/MU1e",
+    "role": "admin",
+    "created_at": "2025-01-14T10:00:00Z"
+  }
+]

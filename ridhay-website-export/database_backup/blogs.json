@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "68c6881ab91a238d2ea83c64",
+    "id": "blog-001",
+    "title": "Ridhay's First Steps!",
+    "content": "Today was such a special day! Ridhay took his very first steps and we couldn't be more proud. The joy on his face as he wobbled from the couch to daddy's arms was absolutely priceless. These are the moments that make our hearts full and remind us why we document this beautiful journey. Every milestone, no matter how small, is a celebration in our household!",
+    "excerpt": "Our little bundle of joy reached a huge milestone today - his very first steps!",
+    "image_url": "https://images.unsplash.com/photo-1519340333755-56e9c1d3611a?w=800&h=600&fit=crop",
+    "is_active": true,
+    "created_at": "2025-01-12T10:00:00Z",
+    "updated_at": "2025-01-12T10:00:00Z"
+  },
+  {
+    "_id": "68c6881ab91a238d2ea83c65",
+    "id": "blog-002",
+    "title": "Family Photoshoot Adventures",
+    "content": "Yesterday we had the most amazing family photoshoot! Ridhay was such a little model, giving us the biggest smiles and cutest poses. Working with family brands has been such a wonderful experience, and seeing Ridhay enjoy every moment makes it even better. We're so grateful for all the love and support from our amazing community!",
+    "excerpt": "Behind the scenes of our latest family photoshoot with some incredible brands!",
+    "image_url": "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&h=600&fit=crop",
+    "is_active": true,
+    "created_at": "2025-01-10T10:00:00Z",
+    "updated_at": "2025-01-10T10:00:00Z"
+  }
+]

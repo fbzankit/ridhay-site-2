@@ -1,0 +1,13 @@
+[
+  {
+    "_id": "68c6881ab91a238d2ea83c66",
+    "id": "affiliate-001",
+    "brand_name": "Kids Fashion Co",
+    "description": "Adorable, comfortable clothing perfect for active toddlers like Ridhay! Use code RIDHAY15 for 15% off your first order.",
+    "logo_url": "https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=200&h=200&fit=crop",
+    "affiliate_link": "https://example.com/kids-fashion",
+    "is_active": true,
+    "clicks": 0,
+    "created_at": "2025-01-14T10:00:00Z"
+  }
+]
